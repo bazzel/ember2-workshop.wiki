@@ -1,7 +1,5 @@
 # Introduction
 
-**This repo is a work-in-progress update for https://github.com/bazzel/ember-workshop**
-
 This repo is a small Ember.js application that you will build during a workshop written by me and [Jeroen](https://github.com/JeroenKnoops) for our company [Kabisa](http://www.kabisa.nl).
 
 On the right you see an index with all the tags used for the exercises. Start with the [installation instructions](https://github.com/bazzel/ember2-workshop/wiki/001-Installation-Instructions) and then proceed with [01.0.0](https://github.com/bazzel/ember2-workshop/wiki/01.0.0-Render-List-Using-Fixtures), and so on.

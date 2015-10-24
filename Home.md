@@ -47,7 +47,7 @@ Since all tools used in the workshop update frequently, we list them here provid
 * Ember 2.0.1
 * Ember Data 2.0.0
 * Ember CLI 1.13.8
-* Ruby on Rails 4.1.6
+* Ruby on Rails 4.2.4
 
 # Feedback
 

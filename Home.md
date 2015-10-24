@@ -1,5 +1,7 @@
 This workshop let's you build an Ember 2 application. It's free and it's totally up to you to decide when to do it and how much time you want to spend on it.
 
+To see what you will build during the workshop, have a look at the [live demo](http://kabisa-ember2-workshop.herokuapp.com/products).
+
 And since it's open source, you can even use this workshop as material for teaching others how to build applications with Ember.
 
 # Introduction
